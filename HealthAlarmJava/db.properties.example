@@ -1,0 +1,5 @@
+# Copy this file to db.properties and fill in your real values.
+# db.properties is gitignored so your real password never gets committed.
+db.url=jdbc:postgresql://localhost:5432/health_alarm
+db.user=postgres
+db.password=CHANGE_ME
